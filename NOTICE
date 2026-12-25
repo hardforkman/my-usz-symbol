@@ -1,0 +1,11 @@
+UZS Sans v2
+UZS currency symbol: Copyright 2024 hardforkman
+
+This font is a modified version of Roboto 2.137.
+Roboto: Copyright 2011 Google Inc. All Rights Reserved.
+Licensed under the Apache License, Version 2.0.
+
+Changes: added the UZS currency symbol at U+E000, mapped U+02BB to the
+existing left single quote glyph, removed the hdmx table, renamed the family.
+
+Roboto is a trademark of Google.

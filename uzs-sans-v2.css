@@ -1,0 +1,7 @@
+@font-face { font-family: "UZS Sans v2"; src: url("fonts/UZSSansV2-Regular.woff2") format("woff2"), url("fonts/UZSSansV2-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "UZS Sans v2"; src: url("fonts/UZSSansV2-Medium.woff2") format("woff2"), url("fonts/UZSSansV2-Medium.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "UZS Sans v2"; src: url("fonts/UZSSansV2-Bold.woff2") format("woff2"), url("fonts/UZSSansV2-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "UZS Sans v2"; src: url("fonts/UZSSansV2-Black.woff2") format("woff2"), url("fonts/UZSSansV2-Black.ttf") format("truetype"); font-weight: 900; font-display: swap; }
+
+/* <span class="uzs">120 000</span> prints the symbol after the amount */
+.uzs::after { content: "\00a0\e000"; font-family: "UZS Sans v2"; }
